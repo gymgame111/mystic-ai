@@ -1,4 +1,4 @@
-import React, { useState, useRef } from 'react';
+import React, { useState } from 'react';
 import { FortuneMethod, MethodType, UserInputData } from '../types';
 import { TAROT_CARDS } from '../constants';
 

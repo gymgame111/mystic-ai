@@ -1,4 +1,3 @@
-import React from 'react';
 import { MethodType, FortuneMethod } from './types';
 
 // Icons as SVG components for better control
